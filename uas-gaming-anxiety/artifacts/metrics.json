@@ -1,0 +1,99 @@
+{
+  "model": "GradientBoosting",
+  "sklearn_version": "1.7.2",
+  "n_rows": 13295,
+  "n_train": 10636,
+  "n_test": 2659,
+  "positive_rate": 0.1737,
+  "candidates": {
+    "LogisticRegression": {
+      "cv_roc_auc": 0.753,
+      "best_params": {
+        "C": 0.05
+      }
+    },
+    "RandomForest": {
+      "cv_roc_auc": 0.7496,
+      "best_params": {
+        "max_depth": 10,
+        "min_samples_leaf": 15,
+        "n_estimators": 200
+      }
+    },
+    "GradientBoosting": {
+      "cv_roc_auc": 0.7538,
+      "best_params": {
+        "learning_rate": 0.05,
+        "max_depth": 2,
+        "n_estimators": 100
+      }
+    }
+  },
+  "threshold": 0.21,
+  "test": {
+    "accuracy": 0.739,
+    "precision": 0.3474,
+    "recall": 0.5714,
+    "f1": 0.4321,
+    "roc_auc": 0.7261,
+    "confusion_matrix": [
+      [
+        1701,
+        496
+      ],
+      [
+        198,
+        264
+      ]
+    ]
+  },
+  "baseline": {
+    "accuracy": 0.8263
+  },
+  "feature_importance": [
+    {
+      "feature": "SWL_T",
+      "importance": 0.19566
+    },
+    {
+      "feature": "Gender",
+      "importance": 0.02117
+    },
+    {
+      "feature": "whyplay",
+      "importance": 0.00337
+    },
+    {
+      "feature": "Hours",
+      "importance": 0.00182
+    },
+    {
+      "feature": "Work",
+      "importance": 0.00097
+    },
+    {
+      "feature": "Age",
+      "importance": 0.00021
+    },
+    {
+      "feature": "Degree",
+      "importance": 0.00014
+    },
+    {
+      "feature": "Platform",
+      "importance": 6e-05
+    },
+    {
+      "feature": "streams",
+      "importance": 0.0
+    },
+    {
+      "feature": "earnings",
+      "importance": 0.0
+    },
+    {
+      "feature": "Playstyle",
+      "importance": 0.0
+    }
+  ]
+}

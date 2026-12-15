@@ -1,0 +1,66 @@
+{
+  "threshold": 0.21,
+  "risk_cutoff": 10,
+  "choices": {
+    "Gender": [
+      "Female",
+      "Male",
+      "Other"
+    ],
+    "Work": [
+      "Employed",
+      "Student (college)",
+      "Student (school)",
+      "Unemployed"
+    ],
+    "Degree": [
+      "Bachelor",
+      "Doctorate",
+      "High School",
+      "Master",
+      "Other"
+    ],
+    "Platform": [
+      "Console",
+      "Mobile",
+      "PC"
+    ],
+    "Playstyle": [
+      "Both",
+      "Multiplayer",
+      "Other",
+      "SinglePlayer"
+    ],
+    "whyplay": [
+      "fun",
+      "improve",
+      "mixed",
+      "other",
+      "relax",
+      "win"
+    ]
+  },
+  "ranges": {
+    "Age": [
+      18,
+      63
+    ],
+    "Hours": [
+      0,
+      119
+    ],
+    "streams": [
+      0,
+      119
+    ],
+    "SWL_T": [
+      5,
+      35
+    ]
+  },
+  "defaults": {
+    "Age": 20,
+    "Hours": 20,
+    "streams": 0
+  }
+}
